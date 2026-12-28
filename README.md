@@ -24,7 +24,7 @@ Sou desenvolvedor full stack e gosto de transformar processos manuais e repetiti
 
 <br><br>
 
-<img src="https://github.com/bielzera01/bielzera01/raw/main/github-metrics.svg" width="100%"/>
+<img src="./github-metrics.svg" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565c0,100:00c853&height=100&section=footer" width="100%"/>
 
