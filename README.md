@@ -12,12 +12,9 @@
 
 Sou desenvolvedor full stack e gosto de transformar processos manuais e repetitivos em sistemas que funcionam sozinhos.
 
-- 🔧 Back-end com **C# e .NET**, criando APIs, regras de negócio e rotinas automatizadas
-- 🎨 Front-end com **React** e **Tailwind**, com foco em telas claras e objetivas
-- 🐍 Automações e scripts com **Python**
-- 🗄️ Dados em **MySQL**
-- 🧹 Código limpo, com responsabilidades bem separadas e fácil de manter
-- 📚 Sempre aprendendo, e o que aprendo vira projeto
+-  Back-end com **C# e .NET**, criando APIs, regras de negócio e rotinas automatizadas
+-  Front-end com **React** e **Tailwind**, com foco em telas claras e objetivas
+-  Automações e scripts com **Python**
 
 <div align="center">
 
